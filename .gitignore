@@ -1,0 +1,38 @@
+# 虚拟环境
+.venv/
+.env/
+venv/
+env/
+
+# PyInstaller打包文件
+build/
+dist/
+*.spec
+
+# Python编译文件
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+logs/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 测试文件
+.pytest_cache/
+.coverage
+
+# 其他临时文件
+*.tmp
+*.temp
+*.bak
